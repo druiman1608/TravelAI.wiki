@@ -1,4 +1,4 @@
-## Funcionalidades
+# Funcionalidades
 
 La aplicación cubrirá los siguientes requisitos y funcionalidades esenciales:
 

@@ -1,1 +1,3 @@
-Pendiente de implementación
+# Documentación técnica TravelAI:
+
+### Pendiente de implementación...

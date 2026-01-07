@@ -1,8 +1,8 @@
 # Esquema Entidad–Relación de la Base de Datos TravelAI:
 
-## Esquema:
+### Esquema:
 
 
 
-## Relaciones:
+### Relaciones:
 - (pendiente de definir)

@@ -1,3 +1,3 @@
-# Documentación técnica TravelAI:
+# Documentación técnica:
 
 ### Pendiente de implementación...

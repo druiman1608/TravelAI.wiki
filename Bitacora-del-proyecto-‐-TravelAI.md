@@ -1,3 +1,3 @@
-# Bitacora del proyecto TravelAI:
+# Bitacora del proyecto:
 
 ### Pendiente de implementación...

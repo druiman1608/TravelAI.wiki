@@ -1,4 +1,4 @@
-## Vistas de la Aplicación
+# Vistas de la Aplicación
 
 ### Vistas Estáticas
 

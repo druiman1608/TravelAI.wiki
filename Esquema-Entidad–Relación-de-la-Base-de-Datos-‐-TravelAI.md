@@ -2,23 +2,26 @@
 
 ### Esquema:
 
-<img width="735" height="598" alt="TravelAI-ER" src="https://github.com/user-attachments/assets/ce59f7dc-13cb-4399-b33b-06b963c3c0b0" />
+<img width="876" height="758" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/fcbb6965-93c6-4dec-9330-480cca7d55b2" />
 
 
 ### Atributos:
 
-<img width="672" height="509" alt="TravelAI-ERAT" src="https://github.com/user-attachments/assets/04a5f0af-0cc3-41b9-b008-7b40cbc40ff4" />
+<img width="962" height="737" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/91944742-5adc-4463-a159-6b79ecc3338f" />
 
 
 ### Relaciones:
 
 | Tabla Origen | Tabla destino | Relación |
 | ------------- | ------------- | ------------- |
-| Usuarios | Reservas | 1:N |
-| Destinos | Hoteles | 1:N |
-| Destinos | Vuelos | 1:N |
-| Hoteles | Paquetes | 1:N |
-| Vuelos | Paquetes | 1:N |
-| Paquetes | Reservas | 1:N |
-| Hoteles | Reservas | 1:N |
-| Vuelos | Reservas | 1:N |
+| Roles | Users | 1:N |
+| Users | UsersPreferences | 1:1 |
+| Users | AIChatLogs | 1:1 |
+| Users | Reservations | 1:N |
+| Locations | Hotels | 1:1 |
+| Locations | Flights | 1:1 |
+| Locations | Activities | 1:1 |
+| Hotels | Package | N:1 |
+| Flights | Package | N:1 |
+| Activities | Package | N:1 |
+| Package | Reservations | 1:N |

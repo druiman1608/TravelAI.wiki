@@ -7,7 +7,7 @@
 
 ### Atributos:
 
-<img width="985" height="745" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/72c65680-b504-4fe9-84f3-aabdc5dde9ca" />
+<img width="986" height="748" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/f3c65a69-6d5d-4552-8e44-292b50d49f26" />
 
 
 ### Relaciones:

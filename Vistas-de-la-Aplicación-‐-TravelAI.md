@@ -24,7 +24,7 @@
 
   - Paquetes
 
-  - Mis viajes
+  - Actividades
 
 ### Vistas CRUD (Mantenimiento)
 

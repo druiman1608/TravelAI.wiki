@@ -2,7 +2,7 @@
 
 ### Esquema:
 
-<img width="1020" height="713" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/69c13497-d579-470e-915b-f1acdf4d9bba" />
+<img width="962" height="673" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/409e71db-5faf-4bf5-b1af-97fb25f79a78" />
 
 
 

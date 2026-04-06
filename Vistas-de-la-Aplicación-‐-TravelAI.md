@@ -2,17 +2,17 @@
 
 ### Vistas Estáticas
 
-* Inicio
+  - Inicio
 
-* Login
+  - Login
 
-* Registro
+  - Registro
 
-* Perfil
+  - Perfil
 
-* Mis Reservas
+  - Mis Reservas
 
-* Mis Favoritos
+  - Mis Favoritos
 
 ### Vistas Dinámicas
 

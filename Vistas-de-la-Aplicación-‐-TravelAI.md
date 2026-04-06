@@ -2,13 +2,17 @@
 
 ### Vistas Estáticas
 
-  - Inicio
+* Inicio
 
-  - Login
+* Login
 
-  - Registro
+* Registro
 
-  - Perfil
+* Perfil
+
+> Mis Reservas
+
+> Mis Favoritos
 
 ### Vistas Dinámicas
 
@@ -28,6 +32,14 @@
 
 ### Vistas CRUD (Mantenimiento)
 
-  - Gestión de usuarios, roles
+  - Gestión de usuarios y roles
 
-  - Gestión de hoteles, vuelos y paquetes de viaje
+  - Gestión de usuarios
+
+  - Gestión de Vuelos
+
+  - Gestión de Hoteles
+
+  - Gestión de Actividades
+
+  - Gestión de Paquetes

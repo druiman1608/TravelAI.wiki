@@ -10,9 +10,9 @@
 
 * Perfil
 
-* * Mis Reservas
+** Mis Reservas
 
-* * Mis Favoritos
+** Mis Favoritos
 
 ### Vistas Dinámicas
 

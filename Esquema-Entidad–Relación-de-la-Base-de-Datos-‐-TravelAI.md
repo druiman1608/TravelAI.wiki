@@ -8,7 +8,7 @@
 
 ### Atributos:
 
-<img width="1007" height="700" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/3ab8e0d5-573c-4eba-a3ea-64ffa3f553c9" />
+<img width="1009" height="701" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/3056921c-f178-4373-b81b-56eb038e248c" />
 
 
 

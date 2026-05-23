@@ -10,5 +10,5 @@
 El proyecto está dividido en dos carpetas principales en el repositorio:
 `/frontend` para React y `/backend` para Laravel.
 
-- [Arquitectura ficheros Backend](Librerias-Usadas-Backend)
-- [Arquitectura ficheros Frontend](Librerias-Usadas-Frontend)
+- [Arquitectura ficheros Backend](Arquitectura-Ficheros-Backend)
+- [Arquitectura ficheros Frontend](Arquitectura-Ficheros-Frontend)

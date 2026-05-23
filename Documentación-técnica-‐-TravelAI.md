@@ -3,4 +3,4 @@
 ## Índice
 
 - [Librerias Backend](Librerias-Usadas-Backend)
-- [Vistas de la aplicación](Vistas-de-la-Aplicación-‐-TravelAI)
+- [Librerias Frontend](Librerias-Usadas-Frontend)

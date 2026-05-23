@@ -3,7 +3,7 @@
 Aquí recojo las incidencias más relevantes que surgieron durante el
 desarrollo y cómo las resolví.
 
-### Error en producción: `t.map is not a function`
+## Error en producción: `t.map is not a function`
 
 **Problema:** Al desplegar por primera vez, todas las vistas de listados
 (hoteles, vuelos, actividades, paquetes) dejaban de funcionar en
@@ -20,7 +20,7 @@ objeto no funciona.
 en todos los hooks de datos. También añadí la misma comprobación en
 `useFilter.js` y en los useMemo de cada hook de datos.
 
-### `useItemDetail` devolvía array vacío
+## `useItemDetail` devolvía array vacío
 
 **Problema:** Después de arreglar el error anterior, las vistas de
 detalle (hotel, vuelo, actividad) dejaban de mostrar información.
@@ -32,7 +32,7 @@ respuestas de detalle, que son objetos individuales, no arrays.
 **Solución:** Reescribí `useItemDetail` usando `useQuery` directamente
 de React Query, sin pasar por `useLiveResource`.
 
-### CORS bloqueando peticiones desde Vercel
+## CORS bloqueando peticiones desde Vercel
 
 **Problema:** Al desplegar el frontend en Vercel, las peticiones al
 backend en Railway eran bloqueadas por CORS. El problema es que

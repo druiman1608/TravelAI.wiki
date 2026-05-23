@@ -1,5 +1,7 @@
 ## Backend (Laravel)
 
+```bash
+
 backend/
 ├── app/
 │   ├── Http/
@@ -19,7 +21,7 @@ backend/
 └── database/
 └── migrations/            → Historial de cambios de la base de datos
 
-
+```
 
 La idea es separar responsabilidades: el controlador recibe la petición
 y devuelve la respuesta, el Service hace los cálculos complejos, y el

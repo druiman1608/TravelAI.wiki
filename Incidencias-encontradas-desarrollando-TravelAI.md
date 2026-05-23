@@ -89,5 +89,5 @@ automáticamente, así que esa validación no tenía sentido y
 encima rompía el caso del admin.
 
 **Solución:** Eliminé esa condición del `ReviewRequest`. El status
-lo asigna siempre el backend — los admins lo cambian desde
+lo asigna siempre el backend - los admins lo cambian desde
 el panel de moderación, no desde el formulario de reseña.

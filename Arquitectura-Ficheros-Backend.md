@@ -6,9 +6,9 @@ backend/
 ├── app/
 │   ├── Http/
 │   │   ├── Controllers/Api/   → Un controlador por cada entidad
-│   │   │                        (HotelApiController, FlightApiController, etc.)
-│   │   ├── Requests/          → Validaciones de los formularios del backend,
-│   │   │                        organizadas por entidad
+│   │   │          
+│   │   ├── Requests/          → Validaciones de los formularios del backend
+│   │   │                        
 │   │   └── Resources/         → Transforman los modelos en JSON para la API
 │   ├── Models/                → Un modelo por tabla de la base de datos
 │   └── Services/              → Lógica de negocio separada del controlador

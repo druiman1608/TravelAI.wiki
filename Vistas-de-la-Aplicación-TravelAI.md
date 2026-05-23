@@ -1,5 +1,3 @@
-# Vistas de la Aplicación
-
 ## Vistas Estáticas
 - Tratamiento de datos
 - Política de privacidad 

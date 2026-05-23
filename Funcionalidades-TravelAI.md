@@ -1,5 +1,3 @@
-# Funcionalidades de TravelAI
-
 TravelAI cubre el ciclo de vida completo de una plataforma de reservas
 de viajes, desde que un usuario anónimo navega el catálogo hasta que
 un administrador gestiona el contenido.

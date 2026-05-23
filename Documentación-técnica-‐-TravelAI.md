@@ -2,5 +2,5 @@
 
 ## Índice
 
-- [Funcionalidades](Librerias-Usadas-Backend-‐-TravelAI)
+- [Librerias Backend](Librerias-Usadas-Backend)
 - [Vistas de la aplicación](Vistas-de-la-Aplicación-‐-TravelAI)

@@ -1,5 +1,3 @@
-# Incidencias
-
 Aquí recojo las incidencias más relevantes que surgieron durante el
 desarrollo y cómo las resolví.
 

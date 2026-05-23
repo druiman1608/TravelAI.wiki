@@ -1,5 +1,3 @@
-# Bitacora del proyecto:
-
 ### Enero: Fase de Ideación y Requisitos:
 
 - Semana 1-2: Decisión de crear una plataforma de viajes que integre Inteligencia Artificial para diferenciarse de las agencias tradicionales.

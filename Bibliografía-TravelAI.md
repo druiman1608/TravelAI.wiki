@@ -1,5 +1,3 @@
-# Bibliografía
-
 ### Documentación oficial
 - [Laravel 11](https://laravel.com/docs/11.x) - Framework backend
 - [React 19](https://react.dev) - Framework frontend

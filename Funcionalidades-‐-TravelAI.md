@@ -46,3 +46,15 @@ un administrador gestiona el contenido.
 - Gestión de hoteles, vuelos, actividades, paquetes, localizaciones y ofertas de vuelo
 - Gestión de reseñas
 - Las mismas capacidades de moderación que el moderador
+
+## Servicios disponibles para reserva
+
+| Tipo | Descripción |
+|---|---|
+| **Hoteles** | Con habitaciones, servicios, imágenes y reseñas |
+| **Vuelos** | Agrupados en ofertas de ida o ida y vuelta |
+| **Actividades** | Excursiones y experiencias con precio y duración |
+| **Paquetes** | Combinación de hotel + vuelo + actividad con precio especial |
+
+Todos los servicios permiten añadir **extras** durante el proceso
+de reserva y seleccionar el número de acompañantes.

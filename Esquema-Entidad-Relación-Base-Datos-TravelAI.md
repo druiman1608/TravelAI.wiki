@@ -1,12 +1,14 @@
 ### Esquema:
 
-<img width="962" height="673" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/409e71db-5faf-4bf5-b1af-97fb25f79a78" />
+<img width="1160" height="800" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/00b3ad7c-0324-4d7e-aada-70d42713584b" />
+
 
 
 
 ### Atributos:
 
-<img width="1009" height="701" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/3056921c-f178-4373-b81b-56eb038e248c" />
+<img width="1400" height="644" alt="TravelAI-AtributosTablas" src="https://github.com/user-attachments/assets/1dad523a-37da-4a5b-80b6-09860fdbf6c5" />
+
 
 
 

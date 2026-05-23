@@ -1,21 +1,17 @@
-# Bibliografía del proyecto:
+# Bibliografía
 
-## Documentación Oficial
+### Documentación oficial
+- [Laravel 11](https://laravel.com/docs/11.x) - Framework backend
+- [React 19](https://react.dev) - Framework frontend
+- [React Query v5](https://tanstack.com/query/v5) - Gestión del estado del servidor
+- [React Router DOM v6](https://reactrouter.com/en/main) - Navegación SPA
+- [Laravel Sanctum](https://laravel.com/docs/11.x/sanctum) - Autenticación por token
+- [Stripe Docs](https://stripe.com/docs) - Integración de pagos
+- [Resend Docs](https://resend.com/docs) - Envío de emails
+- [Groq API](https://console.groq.com/docs) - Modelo de lenguaje para el chat IA
+- [Vite](https://vitejs.dev/guide/) - Bundler del frontend
+- [CSS Modules](https://github.com/css-modules/css-modules) - Sistema de estilos
 
-- Laravel: Laravel Documentation -> https://laravel.com/docs/13.x
-
-- React: React Reference Documentation -> https://react.dev/
-
-- Docker: Docker Documentation -> https://docs.docker.com/manuals/
-
-- MySQL: MySQL 8.0 Reference Manual -> https://dev.mysql.com/doc/refman/8.0/en/
-
-## Herramientas de Diseño
-
-- Figma: Figma Help Center -> https://help.figma.com/
-
-## Utilidades:
-
-- React icons: Icons for the proyect -> https://react-icons.github.io/react-icons/
-
-- React Toastify: Alerts and notifications -> https://fkhadra.github.io/react-toastify/introduction/
+### Despliegue
+- [Vercel](https://vercel.com/docs) - Despliegue del frontend
+- [Railway](https://docs.railway.app) - Despliegue del backend y base de datos

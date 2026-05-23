@@ -23,6 +23,7 @@ backend/
 
 ```
 
+## Razón de la estructura:
 La idea es separar responsabilidades: el controlador recibe la petición
 y devuelve la respuesta, el Service hace los cálculos complejos, y el
 Request valida los datos. Así el código no se mezcla y es más fácil

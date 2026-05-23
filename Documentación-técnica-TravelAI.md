@@ -1,5 +1,3 @@
-# Documentación técnica:
-
 ## Índice
 
 - [Librerias Backend](Librerias-Usadas-Backend)

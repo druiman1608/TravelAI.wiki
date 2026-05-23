@@ -30,7 +30,7 @@ por todos los niveles.
 ## Stripe.js + @stripe/react-stripe-js
 Para el formulario de pago. Stripe proporciona componentes de React
 para los campos de tarjeta que nunca envían los datos al backend
-directamente — todo va cifrado a los servidores de Stripe.
+directamente - todo va cifrado a los servidores de Stripe.
 
 ## React Toastify
 Para las notificaciones. Todas las validaciones de formularios y

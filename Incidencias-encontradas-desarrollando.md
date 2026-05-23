@@ -41,3 +41,55 @@ en la lista de orígenes permitidos.
 
 **Solución:** En lugar de añadir cada URL manualmente, configuré `config/cors.php` de Laravel
 para permitir todos los subdominios de `vercel.app`.
+
+## Las imágenes apuntaban a localhost en producción
+
+**Problema:** Las imágenes de los servicios no cargaban en producción.
+En la consola se veía que las URLs de las imágenes empezaban por
+`http://localhost:8080/storage/...`.
+
+**Causa:** La variable `APP_URL` no estaba configurada en Railway,
+así que Laravel usaba el valor por defecto (`http://localhost:8080`).
+
+**Solución:** Añadí `APP_URL=https://travelai-production-21d9.up.railway.app`
+a las variables de entorno de Railway.
+
+## Stripe: clave publishable undefined
+
+**Problema:** El formulario de pago no cargaba porque Stripe no
+recibía la clave pública.
+
+**Causa:** La variable de entorno en Vercel estaba guardada como
+`VITE_STRIPE_PUBLISHABLE_KEY` pero en el código se leía
+como `VITE_STRIPE_KEY`.
+
+**Solución:** Corregí el nombre de la variable en Vercel para que
+coincidiera con el que usa el código.
+
+## La IA respondía a preguntas no relacionadas con viajes
+
+**Problema:** El asistente de TravelAI respondía cualquier tipo de
+pregunta (recetas, videojuegos, etc.) como si fuera un asistente
+de propósito general.
+
+**Solución:** Mejoré el prompt del sistema añadiendo reglas estrictas
+que obligan al modelo a responder únicamente sobre viajes, turismo
+y los servicios de la plataforma. Si detecta una pregunta fuera
+de ese contexto, responde con un mensaje fijo indicando que solo
+puede ayudar con temas de viajes.
+
+## El admin no podía dejar reseñas
+
+**Problema:** Al intentar publicar una reseña con una cuenta de
+administrador, el backend devolvía un error 422 indicando que
+el campo `status` era obligatorio.
+
+**Causa:** En el `ReviewRequest` había una condición que añadía
+la validación de `status` como requerido para admins y moderadores.
+Pero el controlador siempre asigna `status = 'pending'`
+automáticamente, así que esa validación no tenía sentido y
+encima rompía el caso del admin.
+
+**Solución:** Eliminé esa condición del `ReviewRequest`. El status
+lo asigna siempre el backend — los admins lo cambian desde
+el panel de moderación, no desde el formulario de reseña.

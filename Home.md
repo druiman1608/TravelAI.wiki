@@ -13,7 +13,7 @@ https://www.figma.com/design/vPdK5EgxmQ1DWkNIa8bnMB/TravelAi?node-id=1-2&t=YcrE7
 
 ## Índice
 
-- [Funcionalidades](Funcionalidades-‐-TravelAI)
+- [Funcionalidades](Funcionalidades-TravelAI)
 - [Vistas de la aplicación](Vistas-de-la-Aplicación-‐-TravelAI)
 - [Documentación técnica](Documentación-técnica-‐-TravelAI)
 - [Esquema Entidad–Relación](Esquema-Entidad–Relación-de-la-Base-de-Datos-‐-TravelAI)

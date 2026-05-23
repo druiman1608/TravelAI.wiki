@@ -9,7 +9,7 @@ https://travel-ai-iota-roan.vercel.app
 https://www.figma.com/design/vPdK5EgxmQ1DWkNIa8bnMB/TravelAi?node-id=1-2&t=YcrE7awEi822gs4I-1
 
 **Vídeo:**
-[PENDIENTE]
+https://youtu.be/hVKNvST6bwE
 
 ## Índice
 

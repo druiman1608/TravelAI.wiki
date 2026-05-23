@@ -1,5 +1,3 @@
-# Esquema Entidad–Relación de la Base de Datos:
-
 ### Esquema:
 
 <img width="962" height="673" alt="TravelAI-EntidadRelacion" src="https://github.com/user-attachments/assets/409e71db-5faf-4bf5-b1af-97fb25f79a78" />

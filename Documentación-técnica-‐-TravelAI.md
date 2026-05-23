@@ -1,3 +1,1 @@
 # Documentación técnica:
-
-### Pendiente de implementación...

@@ -46,4 +46,5 @@
 
 - Semana 3: Pruebas de integración y depuración. Optimización de la carga de imágenes y tiempos de respuesta de la IA.
 
-- Semana 4: Preparación de la documentación final. Revisión del despliegue en Docker para la presentación final.
+- Semana 4: Fase de pruebas en producción. Corrección de errores detectados en el despliegue (CORS, variables de entorno, filtros de reseñas). Revisión final y preparación de la documentación.
+
